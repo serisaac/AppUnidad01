@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">appUnidad01</string>
+    <string name="strTitulo">Mi primer Aplicacion Movil</string>
+    <string name="strNombre">Cual es tu nombre?</string>
+    <string name="strSalida">Salida</string>
+
+    <string name="strClick">Dar click</string>
+    <string name="strLimpiar">Limpiar</string>
+    <string name="strCerrar">Cerrar</string>
 </resources>
