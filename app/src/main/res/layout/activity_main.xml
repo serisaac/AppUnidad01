@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
@@ -11,45 +12,49 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
-        android:paddingLeft="20sp"
-        android:paddingRight="20sp"
-        android:paddingTop="15sp"
-        android:paddingBottom="15sp">
+        android:background="@drawable/fondo"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:paddingTop="15dp"
+        android:paddingBottom="15dp">
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@color/black"
             android:gravity="center"
             android:text="@string/strTitulo"
-            android:textColor="@color/blue"
-            android:textSize="30sp"
-            android:textStyle="bold">
-
-        </TextView>
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:background="@drawable/fondo_titulo"
+            android:textStyle="bold"/>
 
         <EditText
             android:id="@+id/txtNombre"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_margin="20sp"
+            android:layout_margin="20dp"
             android:hint="@string/strNombre"
             android:inputType="text"
-            android:paddingTop="20sp">
-
-        </EditText>
+            android:paddingTop="20dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#CCCCCC"
+            android:autofillHints="name"/>
 
         <TextView
             android:id="@+id/txtSalida"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20px"
+            android:layout_marginTop="20dp"
             android:gravity="center"
-            android:paddingBottom="15sp"
+            android:paddingBottom="15dp"
             android:text="@string/strSalida"
-            android:textColor="@color/blue"
-            android:textSize="20sp">
-        </TextView>
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"/>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -58,25 +63,23 @@
             android:orientation="horizontal">
 
             <Button
-                android:id="@+id/btnVlic"
+                android:id="@+id/btnClick"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/strClick">
-            </Button>
+                android:text="@string/strClick"/>
 
             <Button
                 android:id="@+id/btnLimpiar"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/strLimpiar">
-            </Button>
+                android:text="@string/strLimpiar"/>
 
             <Button
                 android:id="@+id/btnCerrar"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/strCerrar">
-            </Button>
+                android:text="@string/strCerrar"/>
+
         </LinearLayout>
 
     </LinearLayout>

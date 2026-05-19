@@ -7,4 +7,17 @@
     <string name="strClick">Dar click</string>
     <string name="strLimpiar">Limpiar</string>
     <string name="strCerrar">Cerrar</string>
+    <string name="strAlumno">Sergio Isaac Moreno Alvarez</string>
+    <string name="strMatricula">2023030527</string>
+    <string name="strMateria">Programacion de Aplicaciones Moviles</string>
+    <string name="strHola">Hola</string>
+    <string name="strImc">IMC</string>
+    <string name="strGrados">Grados</string>
+    <string name="strMoneda">Moneda</string>
+    <string name="strCotizacion">Cotizacion</string>
+    <string name="strSpinner">Spinner</string>
+    <string name="strPreExamen1">PreExamen 1</string>
+    <string name="strPreExamen2">PreExamen 2</string>
+    <string name="strExamen">Examen</string>
+    <string name="strSalir">Salir</string>
 </resources>
