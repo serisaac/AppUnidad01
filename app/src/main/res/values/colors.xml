@@ -8,4 +8,6 @@
     <color name="purple">#861595</color>
     <color name="titulo">#303F9F</color>
     <color name="opciones">#FF4080</color>
+    <color name="titulos">#3F51B5</color>
+    <color name="aceptuar">#9C27B0</color>
 </resources>

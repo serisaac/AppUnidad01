@@ -46,6 +46,10 @@ class AppMenu : AppCompatActivity() {
             val intent = Intent(this, MainActivity::class.java)
             startActivity(intent)
         }
+        crvImc.setOnClickListener {
+            val intent = Intent(this, appImc::class.java)
+            startActivity(intent)
+        }
         
         crvSalir.setOnClickListener {
             val builder = AlertDialog.Builder(this)

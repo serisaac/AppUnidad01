@@ -20,4 +20,9 @@
     <string name="strPreExamen2">PreExamen 2</string>
     <string name="strExamen">Examen</string>
     <string name="strSalir">Salir</string>
+
+    <string name="strCalcular">Calcular</string>
+    <string name="strAltura">Altura Ej. 1.80</string>
+    <string name="strPeso">Peso Ej. 90.5</string>
+    <string name="strResultado">Su resultado aqui</string>
 </resources>

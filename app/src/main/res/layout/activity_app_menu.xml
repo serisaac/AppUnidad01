@@ -20,32 +20,25 @@
             android:paddingBottom="10sp">
 
             <TextView
+                android:id="@+id/lblNombre"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:paddingLeft="10sp"
+                android:paddingTop="10sp"
                 android:text="@string/strAlumno"
                 android:textColor="@color/white"
-                android:textSize="15sp"
-                android:paddingLeft="10sp"
-                android:paddingTop="10sp"
-                android:id="@+id/lblNombre">
+                android:textSize="15sp" />
 
-
-
-            </TextView>
             <TextView
+                android:id="@+id/lblMatricula"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/strMatricula"
-                android:textColor="@color/white"
-                android:textSize="15sp"
+                android:layout_below="@id/lblNombre"
                 android:paddingLeft="10sp"
                 android:paddingTop="10sp"
-                android:id="@+id/lblMatricula"
-                android:layout_below="@id/lblNombre">
-
-            </TextView>
-
-
+                android:text="@string/strMatricula"
+                android:textColor="@color/white"
+                android:textSize="15sp" />
 
             <ImageView
                 android:layout_width="80dp"
@@ -53,382 +46,318 @@
                 android:layout_alignParentRight="true"
                 android:layout_marginRight="11sp"
                 android:layout_marginTop="11sp"
-                android:src="@mipmap/paisaje">
+                android:src="@mipmap/paisaje" />
 
-            </ImageView>
         </RelativeLayout>
+
         <GridLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:columnCount="2"
-            android:rowCount="5"
             android:alignmentMode="alignMargins"
-            android:columnOrderPreserved="false">
+            android:columnCount="2"
+            android:columnOrderPreserved="false"
+            android:rowCount="5">
 
+            <!-- Hola -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/crvHola"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="140dp"
                 android:layout_columnWeight="1"
+                android:layout_margin="8dp"
                 android:layout_rowWeight="1"
                 app:cardCornerRadius="12dp"
-                app:cardElevation="6dp"
-                android:layout_margin="12dp"
-                android:id="@+id/crvHola">
-
+                app:cardElevation="6dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="16sp">
-
+                    android:padding="8dp">
                     <ImageView
-                        android:layout_width="80dp"
-                        android:layout_height="80dp"
-                        android:src="@mipmap/hola">
-
-                    </ImageView>
-
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@mipmap/hola" />
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="18sp"
-                        android:layout_marginBottom="10sp"
+                        android:layout_marginBottom="4dp"
                         android:text="@string/strHola"
-                        android:textColor="@color/opciones">
-
-                    </TextView>
+                        android:textColor="@color/opciones"
+                        android:textSize="16sp" />
                 </LinearLayout>
-
             </androidx.cardview.widget.CardView>
 
+            <!-- IMC -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/crvIMC"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="140dp"
                 android:layout_columnWeight="1"
+                android:layout_margin="8dp"
                 android:layout_rowWeight="1"
                 app:cardCornerRadius="12dp"
-                app:cardElevation="6dp"
-                android:layout_margin="12dp"
-                android:id="@+id/crvIMC">
-
+                app:cardElevation="6dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="16sp">
-
+                    android:padding="8dp">
                     <ImageView
-                        android:layout_width="80dp"
-                        android:layout_height="80dp"
-                        android:src="@mipmap/imc">
-
-                    </ImageView>
-
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@mipmap/imc" />
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="18sp"
-                        android:layout_marginBottom="10sp"
+                        android:layout_marginBottom="4dp"
                         android:text="@string/strImc"
-                        android:textColor="@color/opciones">
-
-                    </TextView>
+                        android:textColor="@color/opciones"
+                        android:textSize="16sp" />
                 </LinearLayout>
-
             </androidx.cardview.widget.CardView>
+
+            <!-- Conversion -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/crvConversion"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="140dp"
                 android:layout_columnWeight="1"
+                android:layout_margin="8dp"
                 android:layout_rowWeight="1"
                 app:cardCornerRadius="12dp"
-                app:cardElevation="6dp"
-                android:layout_margin="12dp"
-                android:id="@+id/crvConversion">
-
+                app:cardElevation="6dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="16sp">
-
+                    android:padding="8dp">
                     <ImageView
-                        android:layout_width="80dp"
-                        android:layout_height="80dp"
-                        android:src="@mipmap/conversion">
-
-                    </ImageView>
-
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@mipmap/conversion" />
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="18sp"
-                        android:layout_marginBottom="10sp"
+                        android:layout_marginBottom="4dp"
                         android:text="@string/strGrados"
-                        android:textColor="@color/opciones">
-
-                    </TextView>
+                        android:textColor="@color/opciones"
+                        android:textSize="16sp" />
                 </LinearLayout>
-
             </androidx.cardview.widget.CardView>
+
+            <!-- Moneda -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/crvMoneda"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="140dp"
                 android:layout_columnWeight="1"
+                android:layout_margin="8dp"
                 android:layout_rowWeight="1"
                 app:cardCornerRadius="12dp"
-                app:cardElevation="6dp"
-                android:layout_margin="12dp"
-                android:id="@+id/crvMoneda">
-
+                app:cardElevation="6dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="16sp">
-
+                    android:padding="8dp">
                     <ImageView
-                        android:layout_width="80dp"
-                        android:layout_height="80dp"
-                        android:src="@mipmap/moneda">
-
-                    </ImageView>
-
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@mipmap/moneda" />
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="18sp"
-                        android:layout_marginBottom="10sp"
+                        android:layout_marginBottom="4dp"
                         android:text="@string/strMoneda"
-                        android:textColor="@color/opciones">
-
-                    </TextView>
+                        android:textColor="@color/opciones"
+                        android:textSize="16sp" />
                 </LinearLayout>
-
             </androidx.cardview.widget.CardView>
+
+            <!-- Cotizacion -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/crvCotizacion"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="140dp"
                 android:layout_columnWeight="1"
+                android:layout_margin="8dp"
                 android:layout_rowWeight="1"
                 app:cardCornerRadius="12dp"
-                app:cardElevation="6dp"
-                android:layout_margin="12dp"
-                android:id="@+id/crvCotizacion">
-
+                app:cardElevation="6dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="16sp">
-
+                    android:padding="8dp">
                     <ImageView
-                        android:layout_width="80dp"
-                        android:layout_height="80dp"
-                        android:src="@mipmap/cotizacion">
-
-                    </ImageView>
-
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@mipmap/cotizacion" />
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="18sp"
-                        android:layout_marginBottom="10sp"
+                        android:layout_marginBottom="4dp"
                         android:text="@string/strCotizacion"
-                        android:textColor="@color/opciones">
-
-                    </TextView>
+                        android:textColor="@color/opciones"
+                        android:textSize="16sp" />
                 </LinearLayout>
-
             </androidx.cardview.widget.CardView>
+
+            <!-- Spinner -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/crvSpinner"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="140dp"
                 android:layout_columnWeight="1"
+                android:layout_margin="8dp"
                 android:layout_rowWeight="1"
                 app:cardCornerRadius="12dp"
-                app:cardElevation="6dp"
-                android:layout_margin="12dp"
-                android:id="@+id/crvSpinner">
-
+                app:cardElevation="6dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="16sp">
-
+                    android:padding="8dp">
                     <ImageView
-                        android:layout_width="80dp"
-                        android:layout_height="80dp"
-                        android:src="@mipmap/fidget_spinner_icon_158566">
-
-                    </ImageView>
-
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@mipmap/fidget_spinner_icon_158566" />
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="18sp"
-                        android:layout_marginBottom="10sp"
+                        android:layout_marginBottom="4dp"
                         android:text="@string/strSpinner"
-                        android:textColor="@color/opciones">
-
-                    </TextView>
+                        android:textColor="@color/opciones"
+                        android:textSize="16sp" />
                 </LinearLayout>
-
             </androidx.cardview.widget.CardView>
+
+            <!-- PreExamen 1 -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/crvPre1"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="140dp"
                 android:layout_columnWeight="1"
+                android:layout_margin="8dp"
                 android:layout_rowWeight="1"
                 app:cardCornerRadius="12dp"
-                app:cardElevation="6dp"
-                android:layout_margin="12dp"
-                android:id="@+id/crvPre1">
-
+                app:cardElevation="6dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="16sp">
-
+                    android:padding="8dp">
                     <ImageView
-                        android:layout_width="80dp"
-                        android:layout_height="80dp"
-                        android:src="@mipmap/fileinterfacesymboloftextpapersheet_79740">
-
-                    </ImageView>
-
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@mipmap/fileinterfacesymboloftextpapersheet_79740" />
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="18sp"
-                        android:layout_marginBottom="10sp"
+                        android:layout_marginBottom="4dp"
                         android:text="@string/strPreExamen1"
-                        android:textColor="@color/opciones">
-
-                    </TextView>
+                        android:textColor="@color/opciones"
+                        android:textSize="16sp" />
                 </LinearLayout>
-
             </androidx.cardview.widget.CardView>
+
+            <!-- PreExamen 2 -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/crvPre2"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="140dp"
                 android:layout_columnWeight="1"
+                android:layout_margin="8dp"
                 android:layout_rowWeight="1"
                 app:cardCornerRadius="12dp"
-                app:cardElevation="6dp"
-                android:layout_margin="12dp"
-                android:id="@+id/crvPre2">
-
+                app:cardElevation="6dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="16sp">
-
+                    android:padding="8dp">
                     <ImageView
-                        android:layout_width="80dp"
-                        android:layout_height="80dp"
-                        android:src="@mipmap/fileinterfacesymboloftextpapersheet_79740">
-
-                    </ImageView>
-
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@mipmap/fileinterfacesymboloftextpapersheet_79740" />
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="18sp"
-                        android:layout_marginBottom="10sp"
+                        android:layout_marginBottom="4dp"
                         android:text="@string/strPreExamen2"
-                        android:textColor="@color/opciones">
-
-                    </TextView>
+                        android:textColor="@color/opciones"
+                        android:textSize="16sp" />
                 </LinearLayout>
-
             </androidx.cardview.widget.CardView>
+
+            <!-- Examen -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/crvExamen"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="140dp"
                 android:layout_columnWeight="1"
+                android:layout_margin="8dp"
                 android:layout_rowWeight="1"
                 app:cardCornerRadius="12dp"
-                app:cardElevation="6dp"
-                android:layout_margin="12dp"
-                android:id="@+id/crvExamen">
-
+                app:cardElevation="6dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="16sp">
-
+                    android:padding="8dp">
                     <ImageView
-                        android:layout_width="80dp"
-                        android:layout_height="80dp"
-                        android:src="@mipmap/fileinterfacesymboloftextpapersheet_79740">
-
-                    </ImageView>
-
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@mipmap/fileinterfacesymboloftextpapersheet_79740" />
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="18sp"
-                        android:layout_marginBottom="10sp"
+                        android:layout_marginBottom="4dp"
                         android:text="@string/strExamen"
-                        android:textColor="@color/opciones">
-
-                    </TextView>
+                        android:textColor="@color/opciones"
+                        android:textSize="16sp" />
                 </LinearLayout>
-
             </androidx.cardview.widget.CardView>
+
+            <!-- Salir -->
             <androidx.cardview.widget.CardView
+                android:id="@+id/crvSalir"
                 android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
+                android:layout_height="140dp"
                 android:layout_columnWeight="1"
+                android:layout_margin="8dp"
                 android:layout_rowWeight="1"
                 app:cardCornerRadius="12dp"
-                app:cardElevation="6dp"
-                android:layout_margin="12dp"
-                android:id="@+id/crvSalir">
-
+                app:cardElevation="6dp">
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="16sp">
-
+                    android:padding="8dp">
                     <ImageView
-                        android:layout_width="80dp"
-                        android:layout_height="80dp"
-                        android:src="@mipmap/salir">
-
-                    </ImageView>
-
+                        android:layout_width="60dp"
+                        android:layout_height="60dp"
+                        android:src="@mipmap/salir" />
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="18sp"
-                        android:layout_marginBottom="10sp"
+                        android:layout_marginBottom="4dp"
                         android:text="@string/strSalir"
-                        android:textColor="@color/opciones">
-
-                    </TextView>
+                        android:textColor="@color/opciones"
+                        android:textSize="16sp" />
                 </LinearLayout>
-
             </androidx.cardview.widget.CardView>
+
         </GridLayout>
-
-
     </LinearLayout>
-
 </ScrollView>
