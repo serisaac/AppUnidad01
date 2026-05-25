@@ -25,4 +25,13 @@
     <string name="strAltura">Altura Ej. 1.80</string>
     <string name="strPeso">Peso Ej. 90.5</string>
     <string name="strResultado">Su resultado aqui</string>
+
+    <string name="strTituloGrados">Convertidor de Grados</string>
+    <string name="strCel">Celsius a Fahrenheit</string>
+    <string name="strFah">Fahrenheit a Celsius</string>
+    <string name="strCantidad">Escribe la cantidad en grados</string>
+    <string name="strMensaje">Falto capturar la cantidad</string>
+    <string name="strSalirapp">¿Deseas salir de la app?</string>
+    <string name="strResultados">Resultado aqui</string>
+    <string name="strCalcula">Calcular</string>
 </resources>
