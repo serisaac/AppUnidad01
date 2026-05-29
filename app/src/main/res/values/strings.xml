@@ -34,4 +34,38 @@
     <string name="strSalirapp">¿Deseas salir de la app?</string>
     <string name="strResultados">Resultado aqui</string>
     <string name="strCalcula">Calcular</string>
+
+    <string-array name="strMonedas">
+        <item>Dolar Americano</item>
+        <item>Dolar Canadiense</item>
+        <item>Euro</item>
+        <item>Libra Esterlina</item>
+    </string-array>
+
+    <string name="strDolarA">17.40</string>
+    <string name="strDolarC">18.50</string>
+    <string name="strEuro">21.40</string>
+    <string name="strLibra">22.18</string>
+
+    <string name="strTituloMon">Convertidor de Monedas</string>
+    <string name="strCantMon">Cantidad de Pesos a convertir</string>
+    <string name="strBtnConv">Convertir</string>
+    <string name="strResul">Su resultado aqui</string>
+
+    <string name="strTituloOP">Operaciones Basicas</string>
+    <string name="strNum1">Ingrese numero 1</string>
+    <string name="strNum2">Ingrese numero 2</string>
+    <string name="strResultadoOP">Resultado:</string>
+    <string name="strBtnCalcular">Calcular:</string>
+    <string name="strBtnLimpiar">Limpiar</string>
+    <string name="strBtnSalir">Salir</string>
+    <string name="strMensajeOP">Los campos son requeridos y no puede ser cero</string>
+
+    <string-array name="strOperaciones">
+        <item>Suma</item>
+        <item>Resta</item>
+        <item>Multiplicacion</item>
+        <item>Division</item>
+    </string-array>
+
 </resources>

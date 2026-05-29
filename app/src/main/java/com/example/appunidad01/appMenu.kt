@@ -17,6 +17,8 @@ class AppMenu : AppCompatActivity() {
     private lateinit var crvCotizacion : CardView
     private lateinit var crvSpinner : CardView
     private lateinit var crvSalir: CardView
+    private lateinit var crvPre1: CardView
+
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -39,6 +41,8 @@ class AppMenu : AppCompatActivity() {
         crvCotizacion = findViewById(R.id.crvCotizacion)
         crvSpinner = findViewById(R.id.crvSpinner)
         crvSalir = findViewById(R.id.crvSalir)
+        crvPre1 = findViewById(R.id.crvPre1)
+
     }
 
     fun eventosClick(){
@@ -54,6 +58,16 @@ class AppMenu : AppCompatActivity() {
             val intent = Intent( this, appGrados::class.java)
             startActivity(intent)
         }
+        crvMonedas.setOnClickListener {
+            val intent = Intent(this, appMonedas::class.java)
+            startActivity(intent)
+        }
+        crvPre1.setOnClickListener {
+            val intent = Intent(this, appOperaciones::class.java)
+            startActivity(intent)
+        }
+
+
         
         crvSalir.setOnClickListener {
             val builder = AlertDialog.Builder(this)
