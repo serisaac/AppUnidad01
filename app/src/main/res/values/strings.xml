@@ -62,6 +62,7 @@
     <string name="strMensajeOP">Los campos son requeridos y no puede ser cero</string>
 
     <string-array name="strOperaciones">
+        <item>Seleccionar</item>
         <item>Suma</item>
         <item>Resta</item>
         <item>Multiplicacion</item>

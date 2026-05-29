@@ -26,6 +26,7 @@ class appOperaciones : AppCompatActivity() {
     private lateinit var btnLimpiar: Button
     private lateinit var btnCerrar: Button
     private var pos: Int = 0
+    private var primeraVez: Boolean = true
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -60,11 +61,12 @@ class appOperaciones : AppCompatActivity() {
         spnOperaciones.onItemSelectedListener = object : AdapterView.OnItemSelectedListener{
             override fun onItemSelected(p0: AdapterView<*>?, p1: View?, p2: Int, p3: Long) {
                 pos = p2
-                when(pos){
-                    0 -> imgOperacion.setImageResource(R.mipmap.suma)
-                    1 -> imgOperacion.setImageResource(R.mipmap.resta)
-                    2 -> imgOperacion.setImageResource(R.mipmap.multiplicar)
-                    3 -> imgOperacion.setImageResource(R.mipmap.dividir)
+                when(p2){
+                    0 -> imgOperacion.setImageResource(R.mipmap.operaciones)
+                    1 -> imgOperacion.setImageResource(R.mipmap.suma)
+                    2 -> imgOperacion.setImageResource(R.mipmap.resta)
+                    3 -> imgOperacion.setImageResource(R.mipmap.multiplicar)
+                    4 -> imgOperacion.setImageResource(R.mipmap.dividir)
                 }
             }
             override fun onNothingSelected(p0: AdapterView<*>?) {
@@ -85,16 +87,17 @@ class appOperaciones : AppCompatActivity() {
             }
 
             val resultado = when(pos){
-                0 -> num1 + num2
-                1 -> num1 - num2
-                2 -> num1 * num2
-                3 -> num1 / num2
+                1 -> num1 + num2
+                2 -> num1 - num2
+                3 -> num1 * num2
+                4 -> num1 / num2
                 else -> 0.0f
             }
             txtResultadoOp.setText("Resultado: ${"%.2f".format(resultado)}")
         }
 
         btnLimpiar.setOnClickListener {
+            primeraVez = true
             spnOperaciones.setSelection(0)
             txtNum1.setText("")
             txtNum2.setText("")
