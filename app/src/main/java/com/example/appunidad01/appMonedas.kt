@@ -80,7 +80,7 @@ class appMonedas : AppCompatActivity() {
                 3->canMx/libra
                 else -> 0.0f
             }
-            txtxResutado.setText(resultado.toString())
+            txtxResutado.setText(String.format("%.2f", resultado))
         }
         btnLimpiar.setOnClickListener {
             spnMonedas.setSelection(0)
