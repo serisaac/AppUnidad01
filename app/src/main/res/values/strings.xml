@@ -69,4 +69,17 @@
         <item>Division</item>
     </string-array>
 
+    <string name="strDomicilio">Av. del Mar</string>
+    <string name="strCiudad">Mazatlan Sinaloa</string>
+    <string name="strMarca">Toyota</string>
+    <string name="strCliente">Nombre del cliente</string>
+    <string name="strFolio">Num. Folio</string>
+    <string name="strDescripcion">Descripcion del Automovil</string>
+    <string name="strPrecio">Valor del Automovil</string>
+    <string name="strPorcentaje">Porcentaje del Pago Inicial</string>
+    <string name="strPlazos">Plazos</string>
+    <string name="strMensual">Pago Mensual</string>
+    <string name="strInicial">Pago Inicial</string>
+    <string name="strFin">Total a Financiar</string>
+
 </resources>
