@@ -17,7 +17,60 @@
         android:paddingRight="15sp">
         <TextView
             android:layout_width="match_parent"
-            android:layout_height="match_parent"
-
-    </LinearLayout>
+            android:layout_height="wrap_content"
+            android:text="@string/strMarca"
+            android:textAlignment="center"
+            android:textSize="30sp"
+            android:textColor="@color/red">
+        </TextView>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/strDomicilio"
+            android:textAlignment="center"
+            android:textSize="20sp">
+    </TextView>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:text="@string/strCiudad"
+        android:textSize="15sp"
+        android:paddingBottom="20sp">
+    </TextView>
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/cotizacion"
+        android:layout_gravity="center"
+        android:paddingBottom="20sp">
+    </ImageView>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="center"
+        android:text="@string/strCliente"
+        android:textSize="20sp">
+    </TextView>
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="20sp"
+        android:textAlignment="center"
+        android:id="@+id/txtCliente"
+        android:hint="Escribe el Nombre del cliente">
+    </EditText>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnEntrar"
+        android:text="Ingresar">
+    </Button>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/btnRegresar"
+        android:text="Regresar">
+    </Button>
+</LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
