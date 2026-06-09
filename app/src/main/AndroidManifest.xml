@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AppUnidad01">
         <activity
+            android:name=".ReciboNominaActivity"
+            android:exported="false" />
+        <activity
             android:name=".appPreExamen2"
             android:exported="false" />
         <activity
