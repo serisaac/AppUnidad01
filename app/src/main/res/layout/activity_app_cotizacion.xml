@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
@@ -10,67 +10,162 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:orientation="vertical"
-        android:paddingBottom="10sp"
-        android:paddingTop="10sp"
-        android:paddingLeft="15sp"
-        android:paddingRight="15sp">
+        android:padding="10sp"
+        android:orientation="vertical">
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/strMarca"
             android:textAlignment="center"
-            android:textSize="30sp"
-            android:textColor="@color/red">
+            android:text="Nombre del Cliente"
+            android:textSize="20sp"
+            android:textColor="@color/red"
+            android:id="@+id/txtCliente">
         </TextView>
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="@string/strDomicilio"
+            android:text="Folio"
+            android:id="@+id/txtFolio">
+        </TextView>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descripción"
+            android:id="@+id/txtDescripcion"
+            android:paddingBottom="20sp">
+        </EditText>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Porcentaje Pago Inicial"
+            android:inputType="numberDecimal"
+            android:textAlignment="textEnd"
+            android:id="@+id/txtPorcentaje"
+            android:paddingBottom="20sp">
+        </EditText>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Precio"
+            android:textAlignment="textEnd"
+            android:id="@+id/txtPrecio"
+            android:paddingBottom="20sp"
+            android:inputType="numberDecimal">
+        </EditText>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plazos"
+            android:textSize="20sp"
             android:textAlignment="center"
+            android:textColor="@color/red"
+            android:paddingBottom="20sp">
+        </TextView>
+
+        <RadioGroup
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="12 Meses"
+                android:id="@+id/rdb12"
+                android:checked="true">
+            </RadioButton>
+
+            <RadioButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="24 Meses"
+                android:id="@+id/rdb24">
+            </RadioButton>
+
+            <RadioButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="36 Meses"
+                android:id="@+id/rdb36">
+            </RadioButton>
+
+            <RadioButton
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="48 Meses"
+                android:id="@+id/rdb48">
+            </RadioButton>
+
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calcular"
+                android:id="@+id/btnCalcular">
+            </Button>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Limpiar"
+                android:id="@+id/btnLimpiar">
+            </Button>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cerrar"
+                android:id="@+id/btnCerrar">
+            </Button>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cálculos"
+            android:textSize="20sp"
+            android:textColor="@color/red"
+            android:textAlignment="center"
+            android:paddingTop="10sp">
+        </TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pago Inicial: $0.00"
+            android:id="@+id/txtPagoInicial"
             android:textSize="20sp">
-    </TextView>
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textAlignment="center"
-        android:text="@string/strCiudad"
-        android:textSize="15sp"
-        android:paddingBottom="20sp">
-    </TextView>
-    <ImageView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:src="@mipmap/cotizacion"
-        android:layout_gravity="center"
-        android:paddingBottom="20sp">
-    </ImageView>
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textAlignment="center"
-        android:text="@string/strCliente"
-        android:textSize="20sp">
-    </TextView>
-    <EditText
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:paddingBottom="20sp"
-        android:textAlignment="center"
-        android:id="@+id/txtCliente"
-        android:hint="Escribe el Nombre del cliente">
-    </EditText>
-    <Button
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:id="@+id/btnEntrar"
-        android:text="Ingresar">
-    </Button>
-    <Button
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:id="@+id/btnRegresar"
-        android:text="Regresar">
-    </Button>
-</LinearLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>
+        </TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Total Financiar: $0.00"
+            android:id="@+id/txtTotalFin"
+            android:textSize="20sp">
+        </TextView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pago Mensual: $0.00"
+            android:id="@+id/txtPagoMensual"
+            android:textSize="20sp">
+        </TextView>
+
+    </LinearLayout>
+
+</ScrollView>

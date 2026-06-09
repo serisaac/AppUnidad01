@@ -82,4 +82,21 @@
     <string name="strInicial">Pago Inicial</string>
     <string name="strFin">Total a Financiar</string>
 
+
+    <string name="strTituloNomina">Calculo de Pago de Nomina</string>
+    <string name="strNombreTrabajador">Nombre del Trabajador</string>
+    <string name="strEntrar">Entrar</string>
+    <string name="btnSalir">Salir</string>
+    <string name="strNumRecibo">Número de recibo</string>
+    <string name="strHorasNormal">Horas trabajadas</string>
+    <string name="strHorasExtras">Horas Extras</string>
+    <string name="strPuesto">Puesto</string>
+    <string name="strAuxiliar">Auxiliar</string>
+    <string name="strAlbanil">Albañil</string>
+    <string name="strIngObra">Ing. Obra</string>
+    <string name="strSubtotal">Subtotal</string>
+    <string name="strImpuesto">Impuesto</string>
+    <string name="strTotal">Total a pagar</string>
+    <string name="strRegresar">Regresar</string>
+    <string name="strMensajeNomina">Todos los campos son requeridos</string>
 </resources>

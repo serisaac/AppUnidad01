@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.AppUnidad01">
         <activity
+            android:name=".appPreExamen2"
+            android:exported="false" />
+        <activity
+            android:name=".appCliente"
+            android:exported="false" />
+        <activity
             android:name=".appCotizacion"
             android:exported="false" />
         <activity

@@ -66,8 +66,10 @@ class AppMenu : AppCompatActivity() {
             val intent = Intent(this, appOperaciones::class.java)
             startActivity(intent)
         }
-
-
+        crvCotizacion.setOnClickListener {
+            val intent = Intent(this, appCliente::class.java)
+            startActivity(intent)
+        }
         
         crvSalir.setOnClickListener {
             val builder = AlertDialog.Builder(this)
