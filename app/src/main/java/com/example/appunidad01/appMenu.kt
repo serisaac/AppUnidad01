@@ -18,6 +18,7 @@ class AppMenu : AppCompatActivity() {
     private lateinit var crvSpinner : CardView
     private lateinit var crvSalir: CardView
     private lateinit var crvPre1: CardView
+    private lateinit var crvPre2: CardView
 
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -42,6 +43,7 @@ class AppMenu : AppCompatActivity() {
         crvSpinner = findViewById(R.id.crvSpinner)
         crvSalir = findViewById(R.id.crvSalir)
         crvPre1 = findViewById(R.id.crvPre1)
+        crvPre2 = findViewById(R.id.crvPre2)
 
     }
 
@@ -70,6 +72,11 @@ class AppMenu : AppCompatActivity() {
             val intent = Intent(this, appCliente::class.java)
             startActivity(intent)
         }
+        crvPre2.setOnClickListener {
+            val intent = Intent(this, appPreExamen2:: class.java)
+            startActivity(intent)
+        }
+
         
         crvSalir.setOnClickListener {
             val builder = AlertDialog.Builder(this)

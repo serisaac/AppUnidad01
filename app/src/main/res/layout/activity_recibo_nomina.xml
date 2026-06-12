@@ -7,4 +7,177 @@
     android:layout_height="match_parent"
     tools:context=".ReciboNominaActivity">
 
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/titulo"
+                android:paddingTop="16dp"
+                android:paddingBottom="16dp"
+                android:layout_marginBottom="16dp"
+                android:text="@string/strTituloNomina"
+                android:textColor="@color/white"
+                android:textSize="25sp"
+                android:textAlignment="center"
+                android:textStyle="bold">
+            </TextView>
+
+            <TextView
+                android:id="@+id/lblNombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="20sp"
+                android:textAlignment="center"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp">
+            </TextView>
+
+            <EditText
+                android:id="@+id/txtNumRecibo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/strNumRecibo"
+                android:inputType="number"
+                android:layout_marginBottom="8dp"
+                android:background="@android:drawable/edit_text">
+            </EditText>
+
+            <EditText
+                android:id="@+id/txtNombreRecibo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/strNombre"
+                android:inputType="text"
+                android:layout_marginBottom="8dp"
+                android:background="@android:drawable/edit_text">
+            </EditText>
+
+            <EditText
+                android:id="@+id/txtHorasNormal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/strHorasNormal"
+                android:inputType="numberDecimal"
+                android:layout_marginBottom="8dp"
+                android:background="@android:drawable/edit_text">
+            </EditText>
+
+            <EditText
+                android:id="@+id/txtHorasExtras"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/strHorasExtras"
+                android:inputType="numberDecimal"
+                android:layout_marginBottom="8dp"
+                android:background="@android:drawable/edit_text">
+            </EditText>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/strPuesto"
+                android:textSize="18sp"
+                android:layout_marginBottom="8dp">
+            </TextView>
+
+            <RadioGroup
+                android:id="@+id/radioGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="16dp">
+
+                <RadioButton
+                    android:id="@+id/rdbAuxiliar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/strAuxiliar"
+                    android:checked="true">
+                </RadioButton>
+
+                <RadioButton
+                    android:id="@+id/rdbAlbanil"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/strAlbanil">
+                </RadioButton>
+
+                <RadioButton
+                    android:id="@+id/rdbIngObra"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/strIngObra">
+                </RadioButton>
+
+            </RadioGroup>
+
+            <EditText
+                android:id="@+id/txtSubtotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/strSubtotal"
+                android:inputType="numberDecimal"
+                android:focusable="false"
+                android:layout_marginBottom="8dp"
+                android:background="@android:drawable/edit_text">
+            </EditText>
+
+            <EditText
+                android:id="@+id/txtImpuesto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/strImpuesto"
+                android:inputType="numberDecimal"
+                android:focusable="false"
+                android:layout_marginBottom="8dp"
+                android:background="@android:drawable/edit_text">
+            </EditText>
+
+            <EditText
+                android:id="@+id/txtTotal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/strTotal"
+                android:inputType="numberDecimal"
+                android:focusable="false"
+                android:layout_marginBottom="16dp"
+                android:background="@android:drawable/edit_text">
+            </EditText>
+
+            <Button
+                android:id="@+id/btnCalcular"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="@string/strCalcular">
+            </Button>
+
+            <Button
+                android:id="@+id/btnLimpiar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="@string/strLimpiar">
+            </Button>
+
+            <Button
+                android:id="@+id/btnRegresar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/strRegresar">
+            </Button>
+
+        </LinearLayout>
+
+    </ScrollView>
+
 </androidx.constraintlayout.widget.ConstraintLayout>
